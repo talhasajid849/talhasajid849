@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:6C63FF,50:3B82F6,100:00C2FF&height=240&section=header&text=Talha%20Sajid&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20%26%20AI%20Engineer%20%7C%20LLMs%20%C2%B7%20RAG%20%C2%B7%20AI%20Agents&descAlignY=60&descSize=20" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C2FF&height=220&section=header&text=Talha%20Sajid&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20and%20AI%20Engineer%20%7C%20LLMs%20%7C%20RAG%20%7C%20AI%20Agents&descAlignY=55&descSize=18" />
 
 <a href="https://talhasajid.engineer" target="_blank"><img src="https://img.shields.io/badge/Portfolio-talhasajid.engineer-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/talha-sajid-swe" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -319,6 +319,6 @@ focus:
 
 *"Let's build something amazing together."* ✨
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,50:3B82F6,100:6C63FF&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:6C63FF&height=100&section=footer" />
 
 </div>
